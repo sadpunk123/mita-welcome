@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#f7f0e5">
+<title>因您而来，向光而行｜致 Mita 老师</title>
+<style>
+:root{--ink:#493d35;--gold:#b68b52;--cream:#fbf7ef;--rose:#c98e83}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f4eee5;color:var(--ink);font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.page{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:28px 18px;position:relative;overflow:hidden}
+.card{width:min(100%,520px);min-height: min(760px, calc(100svh - 40px));border:1px solid rgba(182,139,82,.42);border-radius:24px;background:linear-gradient(145deg,#fffdf8,#f7efe3);box-shadow:0 18px 55px rgba(83,61,42,.13);position:relative;padding:34px 27px;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden}
+.card:before,.card:after{content:"✦";position:absolute;color:rgba(182,139,82,.25);font-size:40px}
+.card:before{top:18px;left:20px}.card:after{bottom:18px;right:20px}
+.eyebrow{letter-spacing:.28em;color:var(--gold);font-size:11px;margin-top:20px}
+.flower{font-size:43px;margin:34px 0 12px;filter:drop-shadow(0 5px 7px #d9c3a2)}
+h1{font-family:"Songti SC","Noto Serif SC",serif;font-size:clamp(30px,8vw,43px);font-weight:500;line-height:1.35;margin:12px 0;color:#5a4537}
+h2{font-family:"Songti SC","Noto Serif SC",serif;font-weight:500;font-size:27px;margin:12px 0 20px}
+.subtitle{font-size:15px;letter-spacing:.12em;color:#8d7057;line-height:1.9}
+.rule{width:64px;height:1px;background:var(--gold);margin:25px auto}
+button{border:0;border-radius:999px;background:linear-gradient(110deg,#c9a16c,#a97945);color:white;padding:14px 31px;font-size:15px;letter-spacing:.12em;box-shadow:0 8px 20px rgba(169,121,69,.24);cursor:pointer;margin-top:auto;margin-bottom:30px}
+button:active{transform:scale(.98)}
+.small{font-size:12px;color:#a38c78;letter-spacing:.1em}
+.welcome{margin:auto 0}
+.message{text-align:left;font-size:15px;line-height:2.05;color:#65554a;max-width:390px;margin:0 auto}
+.message p{margin:0 0 14px}
+.highlight{color:#9c7043;font-weight:600}
+.signature{margin-top:28px;text-align:right;color:#8b7059;line-height:1.9}
+.final{margin:auto 0}
+.final .big{font-family:"Songti SC","Noto Serif SC",serif;font-size:25px;line-height:1.8;color:#75563d}
+.sparkle{position:absolute;color:#d2b17d;opacity:.6;animation:float 5s ease-in-out infinite}
+.s1{top:12%;right:13%;font-size:19px}.s2{top:29%;left:9%;font-size:13px;animation-delay:1s}.s3{bottom:18%;right:12%;font-size:15px;animation-delay:2s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-13px) rotate(20deg)}}
+.screen{display:none;animation:appear .75s ease both}.screen.active{display:flex}
+@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+.petal{position:absolute;top:-30px;width:10px;height:15px;border-radius:80% 0 80% 0;background:rgba(201,142,131,.42);animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translate3d(45px,110vh,0) rotate(420deg);opacity:0}}
+.footer{font-size:11px;color:#b29a82;margin-top:20px;letter-spacing:.12em}
+@media(max-height:700px){.card{min-height:calc(100svh - 24px);padding:22px}.flower{margin:18px 0 8px}.rule{margin:15px auto}.message{font-size:14px;line-height:1.85}}
+</style>
+</head>
+<body>
+<div class="page screen active" id="screen1">
+  <div class="card">
+    <span class="sparkle s1">✧</span><span class="sparkle s2">✦</span><span class="sparkle s3">✧</span>
+    <div class="eyebrow">A WARM WELCOME · 一份特别的心意</div>
+    <div class="flower">🌷</div>
+    <div class="welcome">
+      <div class="subtitle">有一份心意，想亲手送给您</div>
+      <h1>欢迎您，<br>Mita 老师</h1>
+      <div class="rule"></div>
+      <div class="subtitle">期待再次相聚，共赴一场成长之约</div>
+    </div>
+    <button onclick="showScreen(2)">开启这份心意　→</button>
+    <div class="small">轻轻点击，收下一份欢迎</div>
+  </div>
+</div>
+
+<div class="page screen" id="screen2">
+  <div class="card">
+    <span class="sparkle s1">✧</span><span class="sparkle s2">✦</span>
+    <div class="eyebrow">WELCOME, MITA</div>
+    <div class="flower">✦</div>
+    <h1>因为有您，<br>成长有光</h1>
+    <div class="rule"></div>
+    <div class="subtitle">热烈欢迎 Mita 老师莅临分享</div>
+    <div class="message" style="text-align:center;margin-top:30px">
+      <p>带着期待而来，<br>因为每一次相遇，<br>都可能成为成长路上的一束光。</p>
+    </div>
+    <button onclick="showScreen(3)">继续阅读　→</button>
+    <div class="footer">心怀感恩 · 向光而行</div>
+  </div>
+</div>
+
+<div class="page screen" id="screen3">
+  <div class="card">
+    <div class="eyebrow">A LETTER FROM ALL OF US</div>
+    <h2>致 Mita 老师的一封信</h2>
+    <div class="rule"></div>
+    <div class="message">
+      <p>亲爱的 Mita 老师：</p>
+      <p>很高兴能够再次迎来您的分享！</p>
+      <p>一路走来，感谢您用知识启迪我们的思维，用热情点燃我们的动力，也用行动让我们看见成长的意义。</p>
+      <p>您的每一次分享，都不仅是知识的传递，更是一次认知的启发。因为您的引导，我们开始更勇敢地突破自己，也更加懂得团队的意义，懂得珍惜身边的人。</p>
+      <p>这一次，我们怀着期待与感恩，迎接您的到来。愿今天的相聚，再一次成为值得珍藏的成长记忆。</p>
+    </div>
+    <button onclick="showScreen(4)">送上我们的祝福　→</button>
+  </div>
+</div>
+
+<div class="page screen" id="screen4">
+  <div class="card">
+    <span class="sparkle s1">✧</span><span class="sparkle s2">✦</span><span class="sparkle s3">✧</span>
+    <div class="eyebrow">WITH GRATITUDE</div>
+    <div class="flower">🌼</div>
+    <div class="final">
+      <div class="big">以热爱奔赴成长，<br>以感恩珍惜相遇。</div>
+      <div class="rule"></div>
+      <h2>欢迎 Mita 老师！</h2>
+      <div class="subtitle">期待与您再次相见，<br>也期待从您的分享中汲取新的力量。</div>
+      <div class="signature">—— 全体伙伴敬上</div>
+    </div>
+    <button onclick="showScreen(1)">再看一遍　↻</button>
+    <div class="footer">愿每一次相遇，都让彼此成为更好的人</div>
+  </div>
+</div>
+<script>
+function showScreen(n){
+  document.querySelectorAll('.screen').forEach((el,i)=>el.classList.toggle('active',i===n-1));
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+for(let i=0;i<13;i++){
+  const p=document.createElement('i');p.className='petal';
+  p.style.left=(Math.random()*100)+'%';
+  p.style.animationDuration=(7+Math.random()*8)+'s';
+  p.style.animationDelay=(Math.random()*8)+'s';
+  p.style.transform='scale('+(0.6+Math.random()*.8)+')';
+  document.body.appendChild(p);
+}
+</script>
+</body>
+</html>
